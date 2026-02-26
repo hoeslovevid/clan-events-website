@@ -59,4 +59,40 @@ Open **http://localhost:3000** in your browser. Submit a test entry and confirm 
 - **Port:** Set `PORT=8080` (or another port) in `.env` if you don’t want to use 3000.
 - **Deploy:** You can host this on a VPS or a Node-friendly host (e.g. Railway, Render). Set `DISCORD_WEBHOOK_URL` and `PORT` in the host’s environment.
 
+## Connecting to GitHub
+
+This project is already a Git repo with an initial commit. To connect it to GitHub:
+
+1. **Create a new repository on GitHub**
+   - Go to [github.com/new](https://github.com/new).
+   - Choose a name (e.g. `clan-event-website` or `obsidian-oath-fashion-frame`).
+   - Leave “Initialize with README” **unchecked** (you already have files).
+   - Click **Create repository**.
+
+2. **Add the remote and push**
+   - Copy the repo URL (HTTPS or SSH) from the new repo’s page.
+   - In this folder, run (replace with your URL):
+
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+   If your default branch is already `master`, use:
+
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git push -u origin master
+   ```
+
+3. **Later:** After changing files, push with:
+   ```bash
+   git add -A
+   git commit -m "Your message"
+   git push
+   ```
+
+Your `.gitignore` already excludes `node_modules/`, `.env`, and `uploads/`, so secrets and dependencies stay off GitHub.
+
 Good luck with your Fashion Frame event, Tenno.
