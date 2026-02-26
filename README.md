@@ -96,3 +96,4 @@ This project is already a Git repo with an initial commit. To connect it to GitH
 Your `.gitignore` already excludes `node_modules/`, `.env`, and `uploads/`, so secrets and dependencies stay off GitHub.
 
 Good luck with your Fashion Frame event, Tenno.
+# clan-events-website
