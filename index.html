@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Frame — The Obsidian Oath Legion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-stars" aria-hidden="true"></div>
+  <div class="bg-planets" aria-hidden="true">
+    <div class="orbit-sun"></div>
+    <div class="orbit-track orbit-mercury"><div class="planet planet-mercury"></div></div>
+    <div class="orbit-track orbit-venus"><div class="planet planet-venus"></div></div>
+    <div class="orbit-track orbit-earth"><div class="planet planet-earth"></div></div>
+    <div class="orbit-track orbit-mars"><div class="planet planet-mars"></div></div>
+    <div class="orbit-track orbit-jupiter"><div class="planet planet-jupiter"></div></div>
+    <div class="orbit-track orbit-saturn"><div class="planet planet-saturn"></div></div>
+    <div class="orbit-track orbit-uranus"><div class="planet planet-uranus"></div></div>
+    <div class="orbit-track orbit-neptune"><div class="planet planet-neptune"></div></div>
+  </div>
+  <div class="starship" aria-hidden="true">
+    <div class="starship-hull">
+      <div class="starship-fuselage"></div>
+      <div class="starship-cockpit"></div>
+      <div class="starship-wing starship-wing-left"></div>
+      <div class="starship-wing starship-wing-right"></div>
+      <div class="starship-engine-block">
+        <div class="starship-engine"></div>
+        <div class="starship-engine"></div>
+      </div>
+    </div>
+  </div>
+  <div class="page">
+    <header class="header">
+      <div class="logo-wrap">
+        <span class="logo-clan">The Obsidian Oath Legion</span>
+        <span class="logo-text">Fashion Frame</span>
+        <span class="logo-sub">Event Submission</span>
+      </div>
+      <p class="tagline">Submit your look for a chance to win.</p>
+    </header>
+
+    <main class="main">
+      <form id="submission-form" class="form" enctype="multipart/form-data">
+        <section class="form-section">
+          <h2 class="section-title">Identity</h2>
+          <div class="field">
+            <label for="ign">In-Game Name <span class="req">*</span></label>
+            <input type="text" id="ign" name="ign" required placeholder="e.g. TennoMaster" autocomplete="username">
+          </div>
+          <div class="field">
+            <label for="discord">Discord Username <span class="req">*</span></label>
+            <input type="text" id="discord" name="discord" required placeholder="e.g. username or username#1234">
+          </div>
+        </section>
+
+        <section class="form-section">
+          <h2 class="section-title">Warframe</h2>
+          <div class="field">
+            <label for="warframe">Warframe Used <span class="req">*</span></label>
+            <input type="text" id="warframe" name="warframe" required placeholder="e.g. Excalibur, Mesa Prime, Wisp" list="warframe-suggestions">
+            <datalist id="warframe-suggestions">
+              <option value="Ash">
+              <option value="Atlas">
+              <option value="Banshee">
+              <option value="Baruuk">
+              <option value="Caliban">
+              <option value="Chroma">
+              <option value="Citrine">
+              <option value="Cyte-09">
+              <option value="Dagath">
+              <option value="Dante">
+              <option value="Ember">
+              <option value="Equinox">
+              <option value="Excalibur">
+              <option value="Excalibur Umbra">
+              <option value="Frost">
+              <option value="Gara">
+              <option value="Garuda">
+              <option value="Gauss">
+              <option value="Grendel">
+              <option value="Gyre">
+              <option value="Harrow">
+              <option value="Hildryn">
+              <option value="Hydroid">
+              <option value="Inaros">
+              <option value="Ivara">
+              <option value="Jade">
+              <option value="Khora">
+              <option value="Koumei">
+              <option value="Kullervo">
+              <option value="Lavos">
+              <option value="Limbo">
+              <option value="Loki">
+              <option value="Mag">
+              <option value="Mesa">
+              <option value="Mirage">
+              <option value="Nekros">
+              <option value="Nezha">
+              <option value="Nidus">
+              <option value="Nokko">
+              <option value="Nova">
+              <option value="Nyx">
+              <option value="Oberon">
+              <option value="Octavia">
+              <option value="Oraxia">
+              <option value="Protea">
+              <option value="Qorvex">
+              <option value="Revenant">
+              <option value="Rhino">
+              <option value="Saryn">
+              <option value="Sevagoth">
+              <option value="Styanax">
+              <option value="Temple">
+              <option value="Titania">
+              <option value="Trinity">
+              <option value="Uriel">
+              <option value="Valkyr">
+              <option value="Vauban">
+              <option value="Volt">
+              <option value="Voruna">
+              <option value="Wisp">
+              <option value="Wukong">
+              <option value="Xaku">
+              <option value="Yareli">
+              <option value="Zephyr">
+            </datalist>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <h2 class="section-title">Fashion Shots</h2>
+          <p class="field-hint">Upload up to 5 images of your Fashion Frame. (Required — at least one.)</p>
+          <div class="file-zone" id="fashion-zone">
+            <input type="file" id="fashion" name="fashion" accept="image/*" multiple required>
+            <div class="file-placeholder" data-placeholder>
+              <span class="file-icon">📷</span>
+              <span>Click or drop up to 5 images</span>
+              <span class="file-types">PNG, JPG, WEBP</span>
+            </div>
+            <ul class="file-list" id="fashion-list" aria-live="polite"></ul>
+          </div>
+          <p class="field-error" id="fashion-error" role="alert" hidden></p>
+        </section>
+
+        <section class="form-section">
+          <h2 class="section-title">Arsenal</h2>
+          <p class="field-hint">Upload one image of your Arsenal loadout (required).</p>
+          <div class="file-zone" id="arsenal-zone">
+            <input type="file" id="arsenal" name="arsenal" accept="image/*" required>
+            <div class="file-placeholder" data-placeholder>
+              <span class="file-icon">⚙️</span>
+              <span>Click or drop Arsenal screenshot</span>
+              <span class="file-types">PNG, JPG, WEBP</span>
+            </div>
+            <ul class="file-list" id="arsenal-list" aria-live="polite"></ul>
+          </div>
+          <p class="field-error" id="arsenal-error" role="alert" hidden></p>
+        </section>
+
+        <section class="form-section">
+          <h2 class="section-title">Story <span class="optional">(optional)</span></h2>
+          <div class="field">
+            <label for="story">Tell us the story behind your look</label>
+            <textarea id="story" name="story" rows="4" placeholder="Theme, inspiration, or why this look means something to you..."></textarea>
+          </div>
+        </section>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-submit" id="submit-btn">
+            <span class="btn-text">Submit Entry</span>
+          </button>
+          <p class="submit-hint">Your submission will be sent to the Legion event channel.</p>
+        </div>
+      </form>
+
+      <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    </main>
+
+    <footer class="footer">
+      <p>The Obsidian Oath Legion</p>
+      <p class="footer-tag">Good luck, Tenno.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
